@@ -1,0 +1,1 @@
+这是一个mvp的项目，使用了google的mvp架构进行程序的设计，项目中使用了现在比较流行的RxJava与RxAndroid与Retrofit网络框架的搭配使用，项目就是一个简单的查询汉字的功能，界面没有做好，就非常简单的，只是为了练习mvp架构和使用RxJava与Retrofit的使用，所以没有注重界面的编写，想项目中还是用了android的dataBinding，DataBinding是非常好的一个东西，个人非常建议去试试，会用了你会爱上DataBinding的。
